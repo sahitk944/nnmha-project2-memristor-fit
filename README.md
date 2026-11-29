@@ -10,7 +10,6 @@ Engineering. Supervisor: Dr. Richard Schroedter. Group P.
 |---|---|---|
 | 3 | I-V plots and power exponent gamma | done |
 | 4 | Pulse switching data | in progress |
-| 5-17 | Model, fit, analysis, deliverables | not started |
 
 ## What is in the repository
 
