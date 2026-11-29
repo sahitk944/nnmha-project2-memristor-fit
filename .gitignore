@@ -5,4 +5,4 @@ figures/
 *.png
 *.log
 .vscode/
-.idea/
+.idea/.DS_Store
