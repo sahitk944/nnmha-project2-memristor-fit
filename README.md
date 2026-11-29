@@ -5,10 +5,7 @@ Accelerators* (NNMHA), TU Dresden, Chair of Fundamentals of Electrical
 Engineering. Supervisor: Dr. Richard Schroedter. Group P.
 
 Status
-Task	Content	State
-3	I-V plots (gull-wing, loops, arrows) and power exponent gamma	done
-4	Pulse switching data	in progress
-5-17	Model, fit, analysis, deliverables	not started
+<table> <tr><th>Task</th><th>Content</th><th>State</th></tr> <tr><td>3</td><td>I-V plots and power exponent gamma</td><td>done</td></tr> <tr><td>4</td><td>Pulse switching data</td><td>in progress</td></tr> <tr><td>5-17</td><td>Model, fit, analysis, deliverables</td><td>not started</td></tr> </table>
 What is in the repository
 Path	Purpose
 data/	Measurement files (I-V sweeps and pulse switching data), unmodified
