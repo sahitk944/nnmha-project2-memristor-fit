@@ -11,6 +11,7 @@ Engineering. Supervisor: Dr. Richard Schroedter. Group P.
 | 3 | I-V plots and power exponent gamma | done |
 | 4 | Pulse switching data | in progress |
 | 5 | Derive the two-state ODE (removes the implicit Vm/I loop) | done |
+| 6 | Implement the model and `simulate()` with `solve_ivp` | done |
 
 ## What is in the repository
 
@@ -19,8 +20,19 @@ Engineering. Supervisor: Dr. Richard Schroedter. Group P.
 | `data/` | Measurement files (I-V sweeps and pulse switching data), unmodified |
 | `config.py` | Paths and shared constants |
 | `data_tools.py` | Loading and plotting of the measurement data (see below) |
+| `model.py` | Compact memristor model (task 6): `G`, `xdot`, and `simulate(t, V, p)` |
 | `ODE_derivation.md` | Task 5: derivation of the two-state ODE for the memristor model |
 | `requirements.txt` | Python libraries |
+
+### model.py (task 6, on top of the task 5 derivation)
+
+The core memductance `G(x, Vm)`, the state rate `xdot(x, Im, p)`, and `simulate(t, V, p)`,
+which drives the model with a sampled voltage waveform and returns the state and current,
+using `scipy.integrate.solve_ivp` (`method='BDF'`, since the circuit time constant `Rs*Cs`
+is nanoseconds while the state dynamics run over ms–s). Parameters are passed as a
+dictionary (`P50` holds the published 50 um values), never as module globals, so
+different devices can be simulated side by side. See `ODE_derivation.md` for how the
+two-state system was obtained.
 
 ### data_tools.py
 
