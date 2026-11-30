@@ -22,6 +22,7 @@ Engineering. Supervisor: Dr. Richard Schroedter. Group P.
 | `data_tools.py` | Loading and plotting of the measurement data (see below) |
 | `model.py` | Compact memristor model (task 6): `G`, `xdot`, and `simulate(t, V, p)` |
 | `ODE_derivation.md` | Task 5: derivation of the two-state ODE for the memristor model |
+| `check_model.py` | Task 7 gate: published 50 um parameters vs. `IV_data_50um.csv` |
 | `requirements.txt` | Python libraries |
 
 ### model.py (task 6, on top of the task 5 derivation)
@@ -33,6 +34,14 @@ is nanoseconds while the state dynamics run over ms–s). Parameters are passed 
 dictionary (`P50` holds the published 50 um values), never as module globals, so
 different devices can be simulated side by side. See `ODE_derivation.md` for how the
 two-state system was obtained.
+
+### check_model.py (previews the task 7 gate)
+
+Run `python check_model.py` from the repository root. With nothing fitted, the
+published 50 um parameters should reproduce `IV_data_50um.csv` at R² ≈ 0.997 and an rms
+log-current error of about 0.09 decades, which is the accuracy the device is known to
+reach. This is the group's shared "my code works" gate before any fitting is attempted
+— the full task 7 comparison (20 um device, pulse data, plots) is separate.
 
 ### data_tools.py
 
