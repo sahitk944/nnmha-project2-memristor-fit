@@ -10,6 +10,7 @@ Engineering. Supervisor: Dr. Richard Schroedter. Group P.
 |---|---|---|
 | 3 | I-V plots and power exponent gamma | done |
 | 4 | Pulse switching data | in progress |
+| 5 | Derive the two-state ODE (removes the implicit Vm/I loop) | done |
 
 ## What is in the repository
 
@@ -18,6 +19,7 @@ Engineering. Supervisor: Dr. Richard Schroedter. Group P.
 | `data/` | Measurement files (I-V sweeps and pulse switching data), unmodified |
 | `config.py` | Paths and shared constants |
 | `data_tools.py` | Loading and plotting of the measurement data (see below) |
+| `ODE_derivation.md` | Task 5: derivation of the two-state ODE for the memristor model |
 | `requirements.txt` | Python libraries |
 
 ### data_tools.py
